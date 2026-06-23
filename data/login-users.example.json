@@ -1,0 +1,14 @@
+{
+  "singleCompanyUser": {
+    "username": "single.company.user@example.com",
+    "password": "replace-with-password"
+  },
+  "multiCompanyUser": {
+    "username": "multi.company.user@example.com",
+    "password": "replace-with-password"
+  },
+  "invalidUser": {
+    "username": "invalid.user@example.com",
+    "password": "invalid-password"
+  }
+}

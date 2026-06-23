@@ -1,0 +1,8 @@
+{
+  "local": {
+    "baseURL": "https://example.com"
+  },
+  "staging": {
+    "baseURL": "https://example.com"
+  }
+}
